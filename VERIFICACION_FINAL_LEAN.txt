@@ -1,0 +1,13 @@
+VERIFICACION FORMAL LEAN 4.36.0 + MATHLIB — 223_Teorema_3938_CierreGrid3B_Rigidez8567
+Fecha local: 2026-12-31 (Honda, Tolima, Colombia)
+LEAN_NUM_THREADS=1 | lean -j 1
+Teorema3938CierreGrid3B.lean EXIT_CODE=0
+Teorema3938CierreGrid3BVerificado.lean EXIT_CODE=0
+sorry: 0 | sorryAx: 0 | native_decide: 0
+
+=== Salida de #print axioms (Teorema3938CierreGrid3BVerificado.lean) ===
+'Teorema3938CierreGrid3BVerificado.cierreGrid3B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Teorema3938CierreGrid3BVerificado.motor1_cardinal_48' depends on axioms: [propext]
+'Teorema3938CierreGrid3BVerificado.motor2_simetria_signo_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Teorema3938CierreGrid3BVerificado.motor3_involucion_ejes' depends on axioms: [propext, Quot.sound]
+'Teorema3938CierreGrid3BVerificado.teorema_maestro_3938' depends on axioms: [propext, Classical.choice, Quot.sound]

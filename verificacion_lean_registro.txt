@@ -1,0 +1,18 @@
+Teorema #3938 de MILO (cierreGrid3B)
+Fecha: 2026-12-31 (Honda, Tolima, Colombia)
+Toolchain: leanprover/lean4:v4.36.0
+EXIT_CODE_1: 0
+EXIT_CODE_2: 0
+STDOUT_1:
+
+STDOUT_2:
+'Teorema3938CierreGrid3BVerificado.cierreGrid3B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Teorema3938CierreGrid3BVerificado.motor1_cardinal_48' depends on axioms: [propext]
+'Teorema3938CierreGrid3BVerificado.motor2_simetria_signo_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Teorema3938CierreGrid3BVerificado.motor3_involucion_ejes' depends on axioms: [propext, Quot.sound]
+'Teorema3938CierreGrid3BVerificado.teorema_maestro_3938' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+STDERR_1:
+
+STDERR_2:
+
